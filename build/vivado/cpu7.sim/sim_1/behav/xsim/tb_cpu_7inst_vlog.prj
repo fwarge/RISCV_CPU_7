@@ -1,0 +1,18 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../../../rtl/miniRV_SoC.sv" \
+"../../../../../../rtl/myCPU.sv" \
+"../../../../../../rtl/rv32_alu.sv" \
+"../../../../../../rtl/rv32_decoder.sv" \
+"../../../../../../rtl/rv32_dmem.sv" \
+"../../../../../../rtl/rv32_imem.sv" \
+"../../../../../../rtl/rv32_immgen.sv" \
+"../../../../../../rtl/rv32_pc.sv" \
+"../../../../../../rtl/rv32_regfile.sv" \
+"../../../../../../sim/tb_cpu_7inst.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

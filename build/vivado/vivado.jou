@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Mon Sep  7 21:40:58 2026
+# Process ID: 44948
+# Current directory: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent33540 D:\desktop\FPGA\Xilinx\RISCV_CPU_7\build\vivado\cpu7.xpr
+# Log file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado/vivado.log
+# Journal file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado\vivado.jou
+# Running On: farmerbee, OS: Windows, CPU Frequency: 3793 MHz, CPU Physical cores: 16, Host memory: 16312 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado/cpu7.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source tb_cpu_7inst.tcl
+restart; run all
+open_run synth_1 -name synth_1
