@@ -1,0 +1,20 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_alu.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_alu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_decoder.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_decoder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_immgen.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_immgen
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_regfile.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_regfile
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_pc.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_pc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_imem.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_imem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_dmem.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_dmem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/myCPU.sv" into library work
+INFO: [VRFC 10-311] analyzing module myCPU
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/miniRV_SoC.sv" into library work
+INFO: [VRFC 10-311] analyzing module miniRV_SoC
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/sim/tb_cpu_7inst.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_cpu_7inst

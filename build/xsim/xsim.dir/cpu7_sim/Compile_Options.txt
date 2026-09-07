@@ -1,0 +1,1 @@
+"tb_cpu_7inst" -s "cpu7_sim" --debug "typical" 

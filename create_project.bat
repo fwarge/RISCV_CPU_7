@@ -1,0 +1,13 @@
+@echo off
+setlocal
+set "VIVADO_BAT=E:\Xilinx\Vivado\2023.2\bin\vivado.bat"
+if not exist "%VIVADO_BAT%" (
+    echo [ERROR] Vivado 2023.2 was not found.
+    pause
+    exit /b 1
+)
+if not exist "%~dp0logs" mkdir "%~dp0logs"
+call "%VIVADO_BAT%" -mode batch -source "%~dp0scripts\create_project.tcl" -log "%~dp0logs\create_project.log" -journal "%~dp0logs\create_project.jou"
+set "RESULT=%ERRORLEVEL%"
+if not "%~1"=="--no-pause" pause
+exit /b %RESULT%

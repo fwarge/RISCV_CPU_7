@@ -1,0 +1,374 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Mon Sep  7 17:19:21 2026
+# Process ID: 26396
+# Current directory: D:/desktop/FPGA/Xilinx/RISCV_CPU_7
+# Command line: vivado.exe -mode batch -source D:\desktop\FPGA\Xilinx\RISCV_CPU_7\scripts\run_synth.tcl -log D:\desktop\FPGA\Xilinx\RISCV_CPU_7\logs\synthesis.log -journal D:\desktop\FPGA\Xilinx\RISCV_CPU_7\logs\synthesis.jou
+# Log file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/logs/synthesis.log
+# Journal file: D:\desktop\FPGA\Xilinx\RISCV_CPU_7\logs\synthesis.jou
+# Running On: farmerbee, OS: Windows, CPU Frequency: 3793 MHz, CPU Physical cores: 16, Host memory: 16312 MB
+#-----------------------------------------------------------
+source {D:\desktop\FPGA\Xilinx\RISCV_CPU_7\scripts\run_synth.tcl}
+# set script_dir [file dirname [file normalize [info script]]]
+# set project_root [file dirname $script_dir]
+# set project_file [file join $project_root build vivado cpu7.xpr]
+# set report_dir [file join $project_root reports]
+# file mkdir $report_dir
+# open_project $project_file
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado/cpu7.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+# reset_run synth_1
+INFO: [Project 1-1160] Copying file D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado/cpu7.runs/synth_1/miniRV_SoC.dcp to D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado/cpu7.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+# launch_runs synth_1 -jobs 4
+[Mon Sep  7 17:19:30 2026] Launched synth_1...
+Run output will be captured here: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado/cpu7.runs/synth_1/runme.log
+# wait_on_run synth_1
+[Mon Sep  7 17:19:30 2026] Waiting for synth_1 to finish...
+
+*** Running vivado
+    with args -log miniRV_SoC.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source miniRV_SoC.tcl
+
+
+ECHO is off.
+ECHO is off.
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source miniRV_SoC.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado/cpu7.srcs/utils_1/imports/synth_1/miniRV_SoC.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado/cpu7.srcs/utils_1/imports/synth_1/miniRV_SoC.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top miniRV_SoC -part xc7a35tfgg484-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 33108
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 916.719 ; gain = 438.031
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'miniRV_SoC' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/miniRV_SoC.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_imem' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_imem.sv:3]
+	Parameter MEM_WORDS bound to: 1024 - type: integer 
+	Parameter INIT_FILE bound to: program.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'program.mem' is read successfully [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_imem.sv:18]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_imem' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_imem.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_dmem' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_dmem.sv:3]
+	Parameter MEM_WORDS bound to: 1024 - type: integer 
+	Parameter INIT_FILE bound to: data.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'data.mem' is read successfully [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_dmem.sv:22]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_dmem' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_dmem.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'myCPU' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/myCPU.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_decoder' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_decoder.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_decoder' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_decoder.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_immgen' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_immgen.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_immgen' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_immgen.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_regfile' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_regfile.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_regfile' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_regfile.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_alu' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_alu.sv:3]
+INFO: [Synth 8-226] default block is never used [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_alu.sv:13]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_alu' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_alu.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_pc' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_pc.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_pc' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_pc.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'myCPU' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/myCPU.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'miniRV_SoC' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/miniRV_SoC.sv:3]
+WARNING: [Synth 8-7129] Port instruction[19] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[18] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[17] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[16] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[15] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[14] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[13] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[12] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[6] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[5] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[4] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[3] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[2] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[1] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[0] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[24] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[23] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[22] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[21] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[20] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[19] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[18] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[17] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[16] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[15] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[11] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[10] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[9] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[8] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[7] in module rv32_decoder is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1028.719 ; gain = 550.031
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1028.719 ; gain = 550.031
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tfgg484-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1028.719 ; gain = 550.031
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35tfgg484-2
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1028.719 ; gain = 550.031
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 33    
+	                1 Bit    Registers := 1     
++---RAMs : 
+	              32K Bit	(1024 X 32 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 5     
+	   4 Input   32 Bit        Muxes := 3     
+	  33 Input   32 Bit        Muxes := 2     
+	   5 Input    2 Bit        Muxes := 3     
+	   2 Input    2 Bit        Muxes := 2     
+	   5 Input    1 Bit        Muxes := 7     
+	   2 Input    1 Bit        Muxes := 35    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1265.449 ; gain = 786.762
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+------------+---------------+----------------+
+|Module Name | RTL Object | Depth x Width | Implemented As | 
++------------+------------+---------------+----------------+
+|rv32_imem   | mem        | 1024x17       | LUT            | 
+|miniRV_SoC  | p_0_out    | 1024x17       | Block RAM      | 
++------------+------------+---------------+----------------+
+
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+------------------+-----------+----------------------+------------------+
+|Module Name | RTL Object       | Inference | Size (Depth x Width) | Primitives       | 
++------------+------------------+-----------+----------------------+------------------+
+|miniRV_SoC  | Mem_DRAM/mem_reg | Implied   | 1 K x 32             | RAM256X1S x 128  | 
++------------+------------------+-----------+----------------------+------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1274.289 ; gain = 795.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+------------------+-----------+----------------------+------------------+
+|Module Name | RTL Object       | Inference | Size (Depth x Width) | Primitives       | 
++------------+------------------+-----------+----------------------+------------------+
+|miniRV_SoC  | Mem_DRAM/mem_reg | Implied   | 1 K x 32             | RAM256X1S x 128  | 
++------------+------------------+-----------+----------------------+------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance i_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:50 ; elapsed = 00:00:52 . Memory (MB): peak = 1274.289 ; gain = 795.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:53 ; elapsed = 00:00:55 . Memory (MB): peak = 1274.289 ; gain = 795.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:53 ; elapsed = 00:00:55 . Memory (MB): peak = 1274.289 ; gain = 795.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:53 ; elapsed = 00:00:55 . Memory (MB): peak = 1274.289 ; gain = 795.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:53 ; elapsed = 00:00:55 . Memory (MB): peak = 1274.289 ; gain = 795.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:53 ; elapsed = 00:00:55 . Memory (MB): peak = 1274.289 ; gain = 795.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:53 ; elapsed = 00:00:55 . Memory (MB): peak = 1274.289 ; gain = 795.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     1|
+|2     |CARRY4    |    27|
+|3     |LUT1      |     2|
+|4     |LUT2      |   115|
+|5     |LUT3      |   321|
+|6     |LUT4      |    27|
+|7     |LUT5      |   107|
+|8     |LUT6      |   223|
+|9     |MUXF7     |    63|
+|10    |RAM256X1S |   128|
+|11    |RAMB18E1  |     1|
+|12    |FDRE      |   513|
+|13    |IBUF      |     2|
+|14    |OBUF      |    72|
++------+----------+------+
+
+Report Instance Areas: 
++------+-----------+-------------+------+
+|      |Instance   |Module       |Cells |
++------+-----------+-------------+------+
+|1     |top        |             |  1602|
+|2     |  Core_cpu |myCPU        |  1366|
+|3     |    u_alu  |rv32_alu     |     8|
+|4     |    u_pc   |rv32_pc      |   415|
+|5     |    u_rf   |rv32_regfile |   931|
+|6     |  Mem_DRAM |rv32_dmem    |   160|
++------+-----------+-------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:53 ; elapsed = 00:00:55 . Memory (MB): peak = 1274.289 ; gain = 795.602
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 31 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:53 ; elapsed = 00:00:55 . Memory (MB): peak = 1274.289 ; gain = 795.602
+Synthesis Optimization Complete : Time (s): cpu = 00:00:53 ; elapsed = 00:00:55 . Memory (MB): peak = 1274.289 ; gain = 795.602
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1286.254 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 219 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1327.918 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 128 instances were transformed.
+  RAM256X1S => RAM256X1S (MUXF7(x2), MUXF8, RAMS64E(x4)): 128 instances
+
+The system cannot find the path specified.
+Synth Design complete | Checksum: ec401c1b
+INFO: [Common 17-83] Releasing license: Synthesis
+38 Infos, 31 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:55 ; elapsed = 00:00:57 . Memory (MB): peak = 1327.918 ; gain = 857.641
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1327.918 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/vivado/cpu7.runs/synth_1/miniRV_SoC.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file miniRV_SoC_utilization_synth.rpt -pb miniRV_SoC_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Sep  7 17:20:37 2026...
+[Mon Sep  7 17:20:40 2026] synth_1 finished
+wait_on_runs: Time (s): cpu = 00:00:01 ; elapsed = 00:01:10 . Memory (MB): peak = 470.535 ; gain = 0.000
+# set run_status [get_property STATUS [get_runs synth_1]]
+# puts "SYNTHESIS STATUS: $run_status"
+SYNTHESIS STATUS: synth_design Complete!
+# if {$run_status ne "synth_design Complete!"} {
+#     close_project
+#     error "Synthesis did not complete successfully"
+# }
+# open_run synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35tfgg484-2
+INFO: [Device 21-403] Loading part xc7a35tfgg484-2
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 862.969 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 219 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2023.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 980.730 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 128 instances were transformed.
+  RAM256X1S => RAM256X1S (MUXF7(x2), MUXF8, RAMS64E(x4)): 128 instances
+
+# report_utilization -file [file join $report_dir utilization_synth.rpt]
+# report_timing_summary -file [file join $report_dir timing_synth.rpt]
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+# close_project
+# exit
+INFO: [Common 17-206] Exiting Vivado at Mon Sep  7 17:20:49 2026...

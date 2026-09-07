@@ -1,0 +1,14 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/miniRV_SoC.sv,1788772718,systemVerilog,,D:/desktop/FPGA/Xilinx/RISCV_CPU_7/sim/tb_cpu_7inst.sv,,miniRV_SoC,,,,,,,,
+D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/myCPU.sv,1788771830,systemVerilog,,D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/miniRV_SoC.sv,,myCPU,,,,,,,,
+D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_alu.sv,1788771830,systemVerilog,,D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_decoder.sv,,rv32_alu,,,,,,,,
+D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_decoder.sv,1788771830,systemVerilog,,D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_immgen.sv,,rv32_decoder,,,,,,,,
+D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_dmem.sv,1788772364,systemVerilog,,D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/myCPU.sv,,rv32_dmem,,,,,,,,
+D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_imem.sv,1788772364,systemVerilog,,D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_dmem.sv,,rv32_imem,,,,,,,,
+D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_immgen.sv,1788771830,systemVerilog,,D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_regfile.sv,,rv32_immgen,,,,,,,,
+D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_pc.sv,1788771830,systemVerilog,,D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_imem.sv,,rv32_pc,,,,,,,,
+D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_regfile.sv,1788771830,systemVerilog,,D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_pc.sv,,rv32_regfile,,,,,,,,
+D:/desktop/FPGA/Xilinx/RISCV_CPU_7/sim/tb_cpu_7inst.sv,1788771920,systemVerilog,,,,tb_cpu_7inst,,,,,,,,
