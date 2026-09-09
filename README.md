@@ -6,11 +6,12 @@
 
 - `rtl`：可综合 CPU、指令存储器和数据存储器。
 - `sim`：自检式 TestBench。
-- `scripts`：创建 Vivado 工程及一键运行 XSim 的脚本。
+- `scripts`：创建工程、运行 XSim、综合及数字孪生实现的脚本。
 - `mem`：汇编程序与后续存储器初始化文件。
 - `constraints`：后续平台约束。
 - `trace`：后续24条指令 Trace 测试。
-- `twin`：后续 Artix-7 数字孪生适配。
+- `twin`：Artix-7 数字孪生模板工作副本与适配层。
+- `artifacts`：经过检查的数字孪生比特流与布局布线检查点。
 - `docs、reports、video`：比赛提交材料。
 - `build`：脚本生成的 Vivado/XSim 文件。
 - `logs`：编译、展开和仿真日志。
@@ -39,9 +40,18 @@ ALL TESTS PASSED
 
 完整日志位于 `logs/xsim_run.log`。
 
-## 综合检查
+## 综合与实现检查
 
-双击 `run_synth.bat` 可以运行 Vivado 综合。成功后，资源利用率与综合时序报告位于 `reports`。数字孪生平台的实现和比特流需要等官方顶层及 XDC 接入后再运行。
+双击 `run_synth.bat` 可以运行独立 CPU 综合。成功后，资源利用率与综合时序报告位于 `reports`。
+
+数字孪生模板已经接入自研 `miniRV_SoC`。双击 `run_twin_synth.bat` 运行模板综合，双击 `run_twin_impl.bat` 运行与 `synth_cpu7` 关联的 `impl_2`，完成布局布线、时序与 DRC 检查并生成当前 CPU 的比特流。稳定输出位于：
+
+```text
+artifacts/digital_twin/cpu7_digital_twin.bit
+artifacts/digital_twin/cpu7_digital_twin_routed.dcp
+```
+
+最后一次实现结果为 50 MHz、WNS `+3.862 ns`、WHS `+0.169 ns`、0 个时序失败端点、0 个布线错误和 0 个 DRC Error。官方模板仍有 1 条 `CFGBVS-1` 配置电压属性警告，以及 UART/虚拟外设端口未设置 I/O delay；内部未约束时序端点为 0。详细记录见 `reports/twin/implementation/IMPLEMENTATION_SUMMARY.md`。
 
 ## 图形界面
 
@@ -51,4 +61,4 @@ ALL TESTS PASSED
 
 TestBench 使用独立参考模型逐周期核对 PC、寄存器写回、数据存储器和调试接口，并覆盖七条指令、数据依赖、32位回绕、x0写入丢弃、正负立即数、BEQ采取/不采取/向后跳转、复位副作用门控，以及非法指令和非对齐访问停机。
 
-这是七条基础指令版本。比赛最终版本还需按最新命题要求扩展指令、运行官方 Trace，并接入官方数字孪生模板。
+这是七条基础指令版本。当前已经完成官方 A7 数字孪生模板接入、综合、实现和比特流生成；实际平台连接与运行验证仍需在管理端完成。比赛最终版本还需按最新命题要求扩展指令并运行官方 Trace。

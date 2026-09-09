@@ -1,0 +1,12 @@
+# Reproducible transient outputs created by current automation.
+build/xsim/xsim_*.backup.jou
+build/xsim/xsim_*.backup.log
+logs/twin_implementation.jou
+logs/twin_implementation.log
+twin/digital_twin_A7_cpu7/digital_twin.runs/impl_2/
+twin/digital_twin_A7_cpu7/digital_twin.runs/.jobs/vrs_config_*.xml
+
+# Python and editor-local state.
+__pycache__/
+*.pyc
+.idea/
