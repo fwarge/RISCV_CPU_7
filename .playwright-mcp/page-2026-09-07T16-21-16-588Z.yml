@@ -1,0 +1,224 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e7]:
+        - generic [ref=e15]:
+          - link "logo":
+            - /url: /cn/index.jsp
+            - img "logo" [ref=e16] [cursor=pointer]
+        - generic [ref=e19]:
+          - list [ref=e25]:
+            - listitem [ref=e26] [cursor=pointer]:
+              - link "首页" [ref=e28]:
+                - /url: /index.jsp
+            - listitem
+            - listitem [ref=e30]:
+              - generic [ref=e31] [cursor=pointer]: 关于大赛
+            - listitem
+            - listitem [ref=e35]:
+              - generic [ref=e36] [cursor=pointer]: 主赛项参赛
+            - listitem
+            - listitem [ref=e40]:
+              - generic [ref=e41] [cursor=pointer]: 职业技能赛项
+            - listitem
+            - listitem [ref=e45]:
+              - generic [ref=e46] [cursor=pointer]: 新闻通知
+            - listitem
+            - listitem [ref=e50]:
+              - generic [ref=e51] [cursor=pointer]: 芯创分享
+          - generic [ref=e62]:
+            - textbox "请输入关键字" [ref=e64]
+            - generic [ref=e65] [cursor=pointer]
+      - generic [ref=e78]:
+        - heading "第十届全国大学生集成电路创新创业大赛 职业技能赛项初赛通知" [level=1] [ref=e80]
+        - generic [ref=e83]:
+          - paragraph
+          - paragraph [ref=e84]:
+            - strong [ref=e85]: 第十届
+            - strong [ref=e86]: 全国大学生集成电路创新创业大赛
+          - paragraph [ref=e87]:
+            - strong [ref=e88]: 职业技能赛项初赛通知
+          - paragraph:
+            - strong
+          - paragraph [ref=e89]: 各参赛团队：
+          - paragraph [ref=e90]:
+            - generic [ref=e91]: 第十届全国大学生集成电路创新创业大赛职业技能赛项初赛定于9月举办。初赛评审结束后，晋级全国总决赛的团队名单将于9月中旬在大赛官网予以公示。晋级团队将参加10月开赛的全国总决赛。
+          - paragraph [ref=e92]: 请各参赛团队根据各企业命题的赛题要求，提交初赛作品或参加线上比赛，未提交作品或者未参加线上比赛的团队将视为主动弃赛。各企业命题初赛比赛形式及比赛时间如下：
+          - table [ref=e93]:
+            - rowgroup [ref=e94]:
+              - row [ref=e95]:
+                - cell [ref=e96]:
+                  - paragraph [ref=e97]: 企业命题
+                - cell [ref=e98]:
+                  - paragraph [ref=e99]: 初赛方式
+                - cell "提交作品截止时间/比赛时间" [ref=e100]:
+                  - paragraph [ref=e101]:
+                    - generic [ref=e102]: 提交作品截止时间/比赛时间
+              - row [ref=e103]:
+                - cell [ref=e104]:
+                  - paragraph [ref=e105]: “九天慧芯”职业技能企业命题
+                - cell [ref=e106]:
+                  - paragraph [ref=e107]: 线上比赛
+                - cell [ref=e108]:
+                  - paragraph [ref=e109]: 9月12日 13：30-14：45
+              - row [ref=e110]:
+                - cell [ref=e111]:
+                  - paragraph [ref=e112]: “英思”职业技能企业命题
+                - cell [ref=e113]:
+                  - paragraph [ref=e114]: 线上比赛
+                - cell [ref=e115]:
+                  - paragraph [ref=e116]: 9月13日 9：30-11：30
+              - row [ref=e117]:
+                - cell [ref=e118]:
+                  - paragraph [ref=e119]: “奕斯伟计算”职业技能企业命题
+                - cell [ref=e120]:
+                  - paragraph [ref=e121]: 提交作品
+                - cell [ref=e122]:
+                  - paragraph [ref=e123]: 9月 10 日 23：59
+              - row [ref=e124]:
+                - cell [ref=e125]:
+                  - paragraph [ref=e126]: “小眼睛”职业技能企业命题
+                - cell [ref=e127]:
+                  - paragraph [ref=e128]: 提交作品
+                - cell [ref=e129]:
+                  - paragraph [ref=e130]: 9月 10 日 23：59
+              - row [ref=e131]:
+                - cell [ref=e132]:
+                  - paragraph [ref=e133]: “龙芯中科”职业技能企业命题
+                - cell "提交作品+线上答辩" [ref=e134]:
+                  - paragraph [ref=e135]:
+                    - generic [ref=e136]: 提交作品+线上答辩
+                - cell "9月10日 23：59 9 月 14-15日全天" [ref=e137]:
+                  - paragraph [ref=e138]:
+                    - text: 9月10日
+                    - generic [ref=e139]: 23：59
+                  - paragraph [ref=e140]: 9 月 14-15日全天
+              - row [ref=e141]:
+                - cell [ref=e142]:
+                  - paragraph [ref=e143]: “华峰装备”职业技能企业命题
+                - cell [ref=e144]:
+                  - paragraph [ref=e145]: 提交作品
+                - cell [ref=e146]:
+                  - paragraph [ref=e147]: 9月 10 日 23：59
+              - row [ref=e148]:
+                - cell [ref=e149]:
+                  - paragraph [ref=e150]: “信诺达”职业技能企业命题
+                - cell [ref=e151]:
+                  - paragraph [ref=e152]: 提交作品
+                - cell [ref=e153]:
+                  - paragraph [ref=e154]: 9月 10 日 23：59
+              - row [ref=e155]:
+                - cell [ref=e156]:
+                  - paragraph [ref=e157]: “速跃芯仪”职业技能企业命题
+                - cell [ref=e158]:
+                  - paragraph [ref=e159]: 提交作品
+                - cell [ref=e160]:
+                  - paragraph [ref=e161]: 9月 10 日 23：59
+              - row [ref=e162]:
+                - cell [ref=e163]:
+                  - paragraph [ref=e164]: “加速科技”职业技能企业命题
+                - cell "提交作品+线上比赛" [ref=e165]:
+                  - paragraph [ref=e166]:
+                    - generic [ref=e167]: 提交作品+线上比赛
+                - cell "9月10日 23：59 9月12日 15：30-16：30" [ref=e168]:
+                  - paragraph [ref=e169]:
+                    - text: 9月10日
+                    - generic [ref=e170]: 23：59
+                  - paragraph [ref=e171]: 9月12日 15：30-16：30
+              - row [ref=e172]:
+                - cell [ref=e173]:
+                  - paragraph [ref=e174]: “曾益慧创”职业技能企业命题
+                - cell "提交作品+在线调试" [ref=e175]:
+                  - paragraph [ref=e176]:
+                    - generic [ref=e177]: 提交作品+
+                    - text: 在线调试
+                - cell "9月10日 23：59 9月13日 14：00-15：00" [ref=e178]:
+                  - paragraph [ref=e179]:
+                    - text: 9月10日
+                    - generic [ref=e180]: 23：59
+                  - paragraph [ref=e181]: 9月13日 14：00-15：00
+              - row [ref=e182]:
+                - cell [ref=e183]:
+                  - paragraph [ref=e184]: “奥施特”职业技能企业命题
+                - cell [ref=e185]:
+                  - paragraph [ref=e186]: 线上比赛
+                - cell [ref=e187]:
+                  - paragraph [ref=e188]: 9月12日 19：00-21：00
+              - row [ref=e189]:
+                - cell [ref=e190]:
+                  - paragraph [ref=e191]: “紫光教育”职业技能企业命题
+                - cell [ref=e192]:
+                  - paragraph [ref=e193]: 线上比赛
+                - cell [ref=e194]:
+                  - paragraph [ref=e195]: 9月12日 10：00-11：00
+              - row [ref=e196]:
+                - cell [ref=e197]:
+                  - paragraph [ref=e198]: 综合赛道
+                - cell [ref=e199]:
+                  - paragraph [ref=e200]: 提交作品
+                - cell "9月15日 23：59" [ref=e201]:
+                  - paragraph [ref=e202]:
+                    - text: 9月15日
+                    - generic [ref=e203]: 23：59
+          - paragraph [ref=e204]:
+            - generic [ref=e205]: "请参赛团队加入赛事通知QQ群:"
+            - text: 1079408219。各赛题比赛要求详见附件。
+          - paragraph
+          - paragraph [ref=e206]:
+            - link "附件1：初赛各赛题比赛要求" [ref=e207] [cursor=pointer]:
+              - /url: javascript:Site.fileDownload("AHkIABAAGhtBQlVJQUJCQkdBQWdrUFhkMUFZbzhMMlc0d1UiKumZhOS7tjHvvJrliJ3otZvlkITotZvpopjmr5TotZvopoHmsYIuZG9jeCoCW10wAA==");
+          - paragraph [ref=e208]:
+            - link "附件2：初赛作品提交要求" [ref=e209] [cursor=pointer]:
+              - /url: javascript:Site.fileDownload("AHkIABAAGhtBQlVJQUJCQkdBQWdrUFhkMUFZb3NhV0JvUVEiJ+mZhOS7tjLvvJrliJ3otZvkvZzlk4Hmj5DkuqTopoHmsYIuZG9jeCoCW10wAA==");
+          - paragraph [ref=e210]:
+            - link "附件3：初赛线上比赛及答辩要求" [ref=e211] [cursor=pointer]:
+              - /url: javascript:Site.fileDownload("AHkIABAAGhpBQlVJQUJCQkdBQWdrZlhkMUFZb3VQMlpMZyIq6ZmE5Lu2M++8mue6v+S4iuavlOi1m+WPiuetlOi+qeimgeaxgi5kb2N4KgJbXTAA");
+            - text: ‍
+          - paragraph [ref=e212]:
+            - link "附件4：第十届集创赛职业技能赛项文档封面模板" [ref=e213] [cursor=pointer]:
+              - /url: javascript:Site.fileDownload("AHkIABAAGhtBQlVJQUJCQkdBQWd0cHplMUFZb29LV2dqd1kiSOmZhOS7tjTvvJrnrKzljYHlsYrpm4bliJvotZvogYzkuJrmioDog73otZvpobnmlofmoaPlsIHpnaLmqKHmnb8oMSkuZG9jeCoCW10wAA==");
+            - text: ‍
+          - paragraph [ref=e214]:
+            - link "附件5：技能赛logo" [ref=e215] [cursor=pointer]:
+              - /url: javascript:Site.fileDownload("AHkIABAAGiNBQlVJQUJBRUdBQWd0cHplMUFZb29JNkt3d0V3eEJNNHVCRSIR5oqA6IO96LWbbG9nby5wbmcqAltdMAA=");
+          - paragraph [ref=e216]: （以上附件点击下载）
+          - paragraph
+          - paragraph
+          - paragraph [ref=e217]: 全国大学生集成电路创新创业大赛组委会
+          - paragraph [ref=e218]: 2026年9月1日
+          - paragraph [ref=e219]
+        - generic [ref=e221]: 分享
+      - generic [ref=e232]:
+        - generic [ref=e253]:
+          - generic [ref=e254]:
+            - link "首页" [ref=e255] [cursor=pointer]:
+              - /url: /index.jsp
+            - link [ref=e256] [cursor=pointer]:
+              - /url: /col.jsp?id=107
+          - link "关于大赛" [ref=e258] [cursor=pointer]:
+            - /url: /col.jsp?id=107
+          - link "参赛入口" [ref=e260] [cursor=pointer]:
+            - /url: /col.jsp?id=115
+          - link "新闻动态" [ref=e262] [cursor=pointer]:
+            - /url: /col.jsp?id=111
+        - generic [ref=e268]:
+          - paragraph [ref=e269]:
+            - link:
+              - /url: javascript:;
+          - paragraph [ref=e271]: ©2024全国大学生集成电路创新创业大赛 版权所有
+          - paragraph [ref=e272]:
+            - link "管理登录" [ref=e273] [cursor=pointer]:
+              - /url: https://xinynet.webportal.top/?
+    - generic [ref=e274]:
+      - link "򠡀 参赛入口" [ref=e275] [cursor=pointer]:
+        - /url: /col.jsp?id=115
+        - generic [ref=e276]: 򠡀
+        - generic [ref=e277]: 参赛入口
+      - link "򡂐 通知群" [ref=e278] [cursor=pointer]:
+        - /url: /col.jsp?id=120
+        - generic [ref=e279]: 򡂐
+        - generic [ref=e280]: 通知群
+      - generic [ref=e281] [cursor=pointer]:
+        - generic [ref=e282]: 򠤰
+        - generic [ref=e283]: 公众号
+  - generic: 全国大学生集成电路创新业赛

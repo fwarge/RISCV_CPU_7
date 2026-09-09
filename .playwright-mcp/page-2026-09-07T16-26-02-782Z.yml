@@ -1,0 +1,80 @@
+- generic [ref=f2e3]:
+  - generic [ref=f2e4]:
+    - generic [ref=f2e17]:
+      - list [ref=f2e23]:
+        - listitem [ref=f2e24] [cursor=pointer]:
+          - link "首页" [ref=f2e26]:
+            - /url: /index.jsp
+        - listitem
+        - listitem [ref=f2e28]:
+          - generic [ref=f2e29] [cursor=pointer]: 关于大赛
+        - listitem
+        - listitem [ref=f2e33]:
+          - generic [ref=f2e34] [cursor=pointer]: 主赛项参赛
+        - listitem
+        - listitem [ref=f2e38]:
+          - generic [ref=f2e39] [cursor=pointer]: 职业技能赛项
+        - listitem
+        - listitem [ref=f2e43]:
+          - generic [ref=f2e44] [cursor=pointer]: 新闻通知
+        - listitem
+        - listitem [ref=f2e48]:
+          - generic [ref=f2e49] [cursor=pointer]: 芯创分享
+      - generic [ref=f2e60]:
+        - generic [ref=f2e61]:
+          - textbox "请输入关键字"
+        - generic [ref=f2e62] [cursor=pointer]
+    - generic [ref=f2e75]:
+      - heading "第十届集创赛——“奕斯伟计算\"职业技能企业命题" [level=1] [ref=f2e77]
+      - generic [ref=f2e80]:
+        - paragraph [ref=f2e81]
+        - paragraph [ref=f2e83]
+        - heading [level=2] [ref=f2e84]:
+          - generic [ref=f2e85]:
+            - text: （请参赛团队务必有一名成员添加报名题目的交流通知QQ群中，以便及时获取比赛最新通知及进展，避免遗漏重要信息，群号码及入群方式：
+            - link "点击查看" [ref=f2e86] [cursor=pointer]:
+              - /url: https://univ.ciciec.com/nd.jsp?id=783
+            - text: ）
+        - paragraph [ref=f2e87]:
+          - link [ref=f2e88] [cursor=pointer]:
+            - /url: https://www.saikr.com/vse/58262
+        - paragraph [ref=f2e90]
+        - paragraph [ref=f2e91]:
+          - link "初赛报告模板" [ref=f2e92] [cursor=pointer]:
+            - /url: javascript:Site.fileDownload("AHkIABAAGhpBQlVJQUJCUEdBQWduWWJWMUFZb25ZS25GUSIf5aWV5pav5Lyf5Yid6LWb5oql5ZGK5qih5p2/LnppcCoCW10wAA==");
+          - text: （点击下载）
+        - paragraph [ref=f2e93]
+      - generic [ref=f2e95]: 分享
+    - generic [ref=f2e106]:
+      - generic [ref=f2e127]:
+        - generic [ref=f2e128]:
+          - link "首页" [ref=f2e129] [cursor=pointer]:
+            - /url: /index.jsp
+          - link [ref=f2e130] [cursor=pointer]:
+            - /url: /col.jsp?id=107
+        - link "关于大赛" [ref=f2e132] [cursor=pointer]:
+          - /url: /col.jsp?id=107
+        - link "参赛入口" [ref=f2e134] [cursor=pointer]:
+          - /url: /col.jsp?id=115
+        - link "新闻动态" [ref=f2e136] [cursor=pointer]:
+          - /url: /col.jsp?id=111
+      - generic [ref=f2e142]:
+        - paragraph [ref=f2e143]:
+          - link:
+            - /url: javascript:;
+        - paragraph [ref=f2e145]: ©2024全国大学生集成电路创新创业大赛 版权所有
+        - paragraph [ref=f2e146]:
+          - link "管理登录" [ref=f2e147] [cursor=pointer]:
+            - /url: https://xinynet.webportal.top/?
+  - generic [ref=f2e148]:
+    - link "򠡀 参赛入口" [ref=f2e149] [cursor=pointer]:
+      - /url: /col.jsp?id=115
+      - generic [ref=f2e150]: 򠡀
+      - generic [ref=f2e151]: 参赛入口
+    - link "򡂐 通知群" [ref=f2e152] [cursor=pointer]:
+      - /url: /col.jsp?id=120
+      - generic [ref=f2e153]: 򡂐
+      - generic [ref=f2e154]: 通知群
+    - generic [ref=f2e155] [cursor=pointer]:
+      - generic [ref=f2e156]: 򠤰
+      - generic [ref=f2e157]: 公众号

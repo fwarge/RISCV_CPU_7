@@ -1,0 +1,76 @@
+﻿signal_group,virtual_port,logical_signal,jp_connector,jp_pin,gpio_name,fpga_pin,iostandard,notes
+UART,UART_RX,UART_RX,-,-,-,U2,LVCMOS33,A7 board UART RX
+UART,UART_TX,UART_TX,-,-,-,V2,LVCMOS33,A7 board UART TX
+Clock/Reset,CLK_50M,CLK_50M,-,-,-,J19,LVCMOS33,"50 MHz single-ended clock, PLL not required"
+7seg,virtual_seg[0],LED1_A,JP1,20,GPIO1_9N,A16,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[1],LED1_B,JP1,13,GPIO1_6P,C13,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[2],LED1_C,JP1,14,GPIO1_6N,B13,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[3],LED1_D,JP1,10,GPIO1_4N,C17,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[4],LED1_E,JP1,9,GPIO1_4P,D17,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[5],LED1_F,JP1,17,GPIO1_8P,C14,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[6],LED1_G,JP1,24,GPIO1_11N,E17,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[7],LED1_DP,JP1,21,GPIO1_10P,B15,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[8],LED1_CS2,JP1,18,GPIO1_8N,C15,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[9],LED1_CS1,JP1,16,GPIO1_7N,A14,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[10],LED2_A,JP1,33,GPIO1_16P,F19,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[11],LED2_B,JP1,40,GPIO1_19N,E18,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[12],LED2_C,JP1,37,GPIO1_18P,C18,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[13],LED2_D,JP1,23,GPIO1_11P,F16,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[14],LED2_E,JP1,36,GPIO1_17N,D19,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[15],LED2_F,JP1,28,GPIO1_13N,B18,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[16],LED2_G,JP1,38,GPIO1_18N,C19,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[17],LED2_DP,JP1,35,GPIO1_17P,E19,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[18],LED2_CS2,JP1,26,GPIO1_12N,A19,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[19],LED2_CS1,JP1,39,GPIO1_19P,F18,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[20],LED3_A,JP2,7,GPIO2_3P,R18,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[21],LED3_B,JP1,19,GPIO1_9P,A15,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[22],LED3_C,JP2,13,GPIO2_6P,U22,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[23],LED3_D,JP1,15,GPIO1_7P,A13,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[24],LED3_E,JP2,14,GPIO2_6N,V22,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[25],LED3_F,JP2,10,GPIO2_4N,U21,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[26],LED3_G,JP2,5,GPIO2_2P,P19,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[27],LED3_DP,JP2,8,GPIO2_3N,T18,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[28],LED3_CS2,JP2,9,GPIO2_4P,T21,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[29],LED3_CS1,JP1,22,GPIO1_10N,B16,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[30],LED4_A,JP2,4,GPIO2_1N,P17,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[31],LED4_B,JP1,31,GPIO1_15P,B20,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[32],LED4_C,JP1,32,GPIO1_15N,A20,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[33],LED4_D,JP1,25,GPIO1_12P,A18,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[34],LED4_E,JP1,27,GPIO1_13P,B17,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[35],LED4_F,JP2,3,GPIO2_1P,N17,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[36],LED4_G,JP2,2,GPIO2_0N,W22,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[37],LED4_DP,JP2,1,GPIO2_0P,W21,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[38],LED4_CS2,JP2,6,GPIO2_2N,R19,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+7seg,virtual_seg[39],LED4_CS1,JP1,34,GPIO1_16N,F20,LVCMOS33,"Order per digit: A,B,C,D,E,F,G,DP,CS2,CS1; CS1/CS2 swapped as requested"
+LED,virtual_led[0],LED1,JP2,18,GPIO2_8N,AA21,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[1],LED2,JP2,26,GPIO2_12N,Y19,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[2],LED3,JP2,17,GPIO2_8P,AA20,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[3],LED4,JP2,25,GPIO2_12P,Y18,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[4],LED5,JP2,20,GPIO2_9N,AB22,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[5],LED6,JP2,28,GPIO2_13N,W20,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[6],LED7,JP2,19,GPIO2_9P,AB21,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[7],LED8,JP2,27,GPIO2_13P,W19,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[8],LED9,JP2,22,GPIO2_10N,AB20,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[9],LED10,JP2,32,GPIO2_15N,AB18,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[10],LED11,JP2,21,GPIO2_10P,AA19,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[11],LED12,JP2,31,GPIO2_15P,AA18,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[12],LED13,JP2,24,GPIO2_11N,V20,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[13],LED14,JP2,34,GPIO2_16N,V19,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[14],LED15,JP2,23,GPIO2_11P,U20,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[15],LED16,JP2,33,GPIO2_16P,V18,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[16],LED17,JP2,15,GPIO2_7P,Y21,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[17],LED18,JP2,44,GPIO2_21N,R17,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[18],LED19,JP2,16,GPIO2_7N,Y22,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[19],LED20,JP2,43,GPIO2_21P,P16,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[20],LED21,JP2,36,GPIO2_17N,W17,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[21],LED22,JP2,46,GPIO2_22N,N14,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[22],LED23,JP2,35,GPIO2_17P,V17,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[23],LED24,JP2,45,GPIO2_22P,N13,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[24],LED25,JP2,38,GPIO2_18N,U18,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[25],LED26,JP2,48,GPIO2_23N,R16,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[26],LED27,JP2,37,GPIO2_18P,U17,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[27],LED28,JP2,47,GPIO2_23P,P15,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[28],LED29,JP2,40,GPIO2_19N,R14,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[29],LED30,JP2,50,GPIO2_24N,AB6,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[30],LED31,JP2,39,GPIO2_19P,P14,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32
+LED,virtual_led[31],LED32,JP2,49,GPIO2_24P,AB7,LVCMOS33,virtual_led[0]=LED1 ... virtual_led[31]=LED32

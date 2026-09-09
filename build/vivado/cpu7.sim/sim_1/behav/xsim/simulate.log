@@ -1,0 +1,25 @@
+Time resolution is 1 ps
+PASS: reset suppresses commit and stores
+PASS: reference model checked 136 instruction commits
+Coverage ADD=30 SUB=30 AND=25 OR=25 LW=13 SW=2 BEQ=11
+Coverage BEQ_taken=6 BEQ_not_taken=5 negative_branch=3 negative_memory=2 x0_discard=2 LW_x0=1
+PASS: fault scenario 1
+PASS: fault scenario 2
+PASS: fault scenario 3
+PASS: fault scenario 4
+PASS: reset recovers normal execution after fault
+Checked commits=138; random R instructions=96; fault scenarios=4
+ALL TESTS PASSED
+$finish called at time : 1696 ns : File "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/sim/tb_cpu_7inst.sv" Line 440
+PASS: reset suppresses commit and stores
+PASS: reference model checked 136 instruction commits
+Coverage ADD=30 SUB=30 AND=25 OR=25 LW=13 SW=2 BEQ=11
+Coverage BEQ_taken=6 BEQ_not_taken=5 negative_branch=3 negative_memory=2 x0_discard=2 LW_x0=1
+PASS: fault scenario 1
+PASS: fault scenario 2
+PASS: fault scenario 3
+PASS: fault scenario 4
+PASS: reset recovers normal execution after fault
+Checked commits=138; random R instructions=96; fault scenarios=4
+ALL TESTS PASSED
+$finish called at time : 1696 ns : File "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/sim/tb_cpu_7inst.sv" Line 440

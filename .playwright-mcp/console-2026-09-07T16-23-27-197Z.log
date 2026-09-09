@@ -1,0 +1,9 @@
+[   22444ms] [LOG] Error: Network Error
+    at da (https://jzfe.faisys.com/dist/jz/request/jzRequest.min.js?v=202609021400:2:32938)
+    at a.onerror (https://jzfe.faisys.com/dist/jz/request/jzRequest.min.js?v=202609021400:2:35818) Error: Network Error
+    at da (https://jzfe.faisys.com/dist/jz/request/jzRequest.min.js?v=202609021400:2:32938)
+    at a.onerror (https://jzfe.faisys.com/dist/jz/request/jzRequest.min.js?v=202609021400:2:35818) @ https://jzfe.faisys.com/dist/jz/request/jzRequest.min.js?v=202609021400:1
+[   22445ms] [ERROR] [initGuestAiAgentState] Error: 连接服务器失败!
+    at da (https://jzfe.faisys.com/dist/jz/request/jzRequest.min.js?v=202609021400:2:32938)
+    at a.onerror (https://jzfe.faisys.com/dist/jz/request/jzRequest.min.js?v=202609021400:2:35818) @ https://0.ss.508sys.com/js/rjs/dist/v2/visitor/dist/6277.e2db41bb.js:0
+[   22446ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://univ.ciciec.com/api/guest/aiAgent/getAiAgentSwitch?_v=1788798219636:0

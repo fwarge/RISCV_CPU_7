@@ -18,3 +18,4 @@ launch_simulation
 source tb_cpu_7inst.tcl
 restart; run all
 open_run synth_1 -name synth_1
+close_sim

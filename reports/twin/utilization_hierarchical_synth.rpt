@@ -1,0 +1,41 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
+| Date         : Tue Sep  8 14:30:54 2026
+| Host         : farmerbee running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 6 -file D:/desktop/FPGA/Xilinx/RISCV_CPU_7/reports/twin/utilization_hierarchical_synth.rpt
+| Design       : top
+| Device       : xc7a35tfgg484-2
+| Speed File   : -2
+| Design State : Synthesized
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+-----------------+------------+------------+---------+------+-----+--------+--------+------------+
+|        Instance        |      Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------------+-----------------+------------+------------+---------+------+-----+--------+--------+------------+
+| top                    |           (top) |       1508 |        996 |     512 |    0 | 826 |      0 |      1 |          0 |
+|   (top)                |           (top) |         25 |         25 |       0 |    0 |  35 |      0 |      1 |          0 |
+|   student_top_inst     |     student_top |       1279 |        767 |     512 |    0 | 556 |      0 |      0 |          0 |
+|     (student_top_inst) |     student_top |          1 |          1 |       0 |    0 |  38 |      0 |      0 |          0 |
+|     cpu_soc            |      miniRV_SoC |       1234 |        722 |     512 |    0 | 513 |      0 |      0 |          0 |
+|       Core_cpu         |           myCPU |        690 |        690 |       0 |    0 | 513 |      0 |      0 |          0 |
+|         (Core_cpu)     |           myCPU |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|         u_alu          |        rv32_alu |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         u_pc           |         rv32_pc |        487 |        487 |       0 |    0 |  32 |      0 |      0 |          0 |
+|         u_rf           |    rv32_regfile |        203 |        203 |       0 |    0 | 480 |      0 |      0 |          0 |
+|       Mem_DRAM         |       rv32_dmem |        544 |         32 |     512 |    0 |   0 |      0 |      0 |          0 |
+|     seg_driver         |     display_seg |         44 |         44 |       0 |    0 |   5 |      0 |      0 |          0 |
+|   twin_controller_inst | twin_controller |        100 |        100 |       0 |    0 | 153 |      0 |      0 |          0 |
+|   uart_inst            |            uart |        104 |        104 |       0 |    0 |  82 |      0 |      0 |          0 |
++------------------------+-----------------+------------+------------+---------+------+-----+--------+--------+------------+
+
+

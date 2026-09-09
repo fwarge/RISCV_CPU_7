@@ -1,0 +1,163 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Tue Sep  8 14:08:55 2026
+# Process ID: 48328
+# Current directory: D:/desktop/FPGA/Xilinx/RISCV_CPU_7
+# Command line: vivado.exe -mode batch -source D:\desktop\FPGA\Xilinx\RISCV_CPU_7\scripts\check_twin_elaboration.tcl -log D:\desktop\FPGA\Xilinx\RISCV_CPU_7\logs\check_twin_elaboration.log -journal D:\desktop\FPGA\Xilinx\RISCV_CPU_7\logs\check_twin_elaboration.jou
+# Log file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/logs/check_twin_elaboration.log
+# Journal file: D:\desktop\FPGA\Xilinx\RISCV_CPU_7\logs\check_twin_elaboration.jou
+# Running On: farmerbee, OS: Windows, CPU Frequency: 3793 MHz, CPU Physical cores: 16, Host memory: 16312 MB
+#-----------------------------------------------------------
+source {D:\desktop\FPGA\Xilinx\RISCV_CPU_7\scripts\check_twin_elaboration.tcl}
+# set script_dir [file dirname [file normalize [info script]]]
+# set project_root [file dirname $script_dir]
+# set project_file [file normalize \
+#     [file join $project_root twin digital_twin_A7_cpu7 digital_twin.xpr]]
+# open_project $project_file
+Scanning sources...
+Finished scanning sources
+open_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 465.797 ; gain = 185.551
+# update_compile_order -fileset sources_1
+# set design_set [get_filesets sources_1]
+# if {[get_property TOP $design_set] ne "top"} {
+#     error "Unexpected design top: [get_property TOP $design_set]"
+# }
+# if {[get_property PART [current_project]] ne "xc7a35tfgg484-2"} {
+#     error "Unexpected FPGA part: [get_property PART [current_project]]"
+# }
+# synth_design -rtl -name rtl_1 -top top -part xc7a35tfgg484-2
+Command: synth_design -rtl -name rtl_1 -top top -part xc7a35tfgg484-2
+Starting synth_design
+INFO: [Device 21-403] Loading part xc7a35tfgg484-2
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 48648
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1300.504 ; gain = 438.719
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/top.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'uart' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/uart.sv:22]
+	Parameter CLK_FREQ bound to: 50000000 - type: integer 
+	Parameter BAUD_RATE bound to: 9600 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/uart.sv:147]
+INFO: [Synth 8-6155] done synthesizing module 'uart' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/uart.sv:22]
+INFO: [Synth 8-6157] synthesizing module 'twin_controller' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/twin_controller.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'twin_controller' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/twin_controller.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'student_top' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/student_top.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'miniRV_SoC' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/miniRV_SoC.sv:3]
+	Parameter MEM_WORDS bound to: 1024 - type: integer 
+	Parameter IMEM_INIT_FILE bound to: program.mem - type: string 
+	Parameter DMEM_INIT_FILE bound to: data.mem - type: string 
+INFO: [Synth 8-6157] synthesizing module 'rv32_imem' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_imem.sv:3]
+	Parameter MEM_WORDS bound to: 1024 - type: integer 
+	Parameter INIT_FILE bound to: program.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'program.mem' is read successfully [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_imem.sv:18]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_imem' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_imem.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_dmem' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_dmem.sv:3]
+	Parameter MEM_WORDS bound to: 1024 - type: integer 
+	Parameter INIT_FILE bound to: data.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'data.mem' is read successfully [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_dmem.sv:22]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_dmem' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_dmem.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'myCPU' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/myCPU.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_decoder' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_decoder.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_decoder' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_decoder.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_immgen' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_immgen.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_immgen' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_immgen.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_regfile' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_regfile.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_regfile' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_regfile.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_alu' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_alu.sv:3]
+INFO: [Synth 8-226] default block is never used [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_alu.sv:13]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_alu' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_alu.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'rv32_pc' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_pc.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'rv32_pc' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/rv32_pc.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'myCPU' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/myCPU.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'miniRV_SoC' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/rtl/miniRV_SoC.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'display_seg' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/display_seg.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'seg7' [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/seg7.sv:23]
+INFO: [Synth 8-226] default block is never used [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/seg7.sv:29]
+INFO: [Synth 8-6155] done synthesizing module 'seg7' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/seg7.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'display_seg' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/display_seg.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'student_top' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/student_top.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'top' (0#1) [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/sources_1/new/top.sv:23]
+WARNING: [Synth 8-7129] Port instruction[19] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[18] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[17] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[16] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[15] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[14] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[13] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[12] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[6] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[5] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[4] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[3] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[2] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[1] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[0] in module rv32_immgen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[24] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[23] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[22] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[21] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[20] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[19] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[18] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[17] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[16] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[15] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[11] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[10] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[9] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[8] in module rv32_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instruction[7] in module rv32_decoder is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1416.340 ; gain = 554.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1416.340 ; gain = 554.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1416.340 ; gain = 554.555
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1416.340 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/constrs_1/new/digital_twin.xdc]
+WARNING: [Constraints 18-619] A clock with name 'CLK_50M' already exists, overwriting the previous clock with the same name. [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/constrs_1/new/digital_twin.xdc:95]
+Finished Parsing XDC File [D:/desktop/FPGA/Xilinx/RISCV_CPU_7/twin/digital_twin_A7_cpu7/digital_twin.srcs/constrs_1/new/digital_twin.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1488.266 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1488.266 ; gain = 626.480
+42 Infos, 31 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:12 ; elapsed = 00:00:24 . Memory (MB): peak = 1488.266 ; gain = 1022.469
+# set cpu_cells [get_cells -hierarchical -quiet *cpu_soc*]
+# if {[llength $cpu_cells] == 0} {
+#     error "miniRV_SoC instance cpu_soc was not found after elaboration"
+# }
+# puts "TWIN_ELABORATION_PASSED"
+TWIN_ELABORATION_PASSED
+# puts "DESIGN_TOP=[get_property TOP $design_set]"
+DESIGN_TOP=top
+# puts "SIM_TOP=[get_property TOP [get_filesets sim_1]]"
+SIM_TOP=tb_top
+# puts "FPGA_PART=[get_property PART [current_project]]"
+FPGA_PART=xc7a35tfgg484-2
+# puts "CPU_CELLS=$cpu_cells"
+CPU_CELLS=student_top_inst/cpu_soc
+# close_design
+# close_project
+# exit
+INFO: [Common 17-206] Exiting Vivado at Tue Sep  8 14:09:31 2026...

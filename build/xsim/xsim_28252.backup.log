@@ -1,0 +1,33 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Mon Sep  7 17:19:11 2026
+# Process ID: 28252
+# Current directory: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/xsim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/cpu7_sim/xsim_script.tcl}
+# Log file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/xsim/xsim.log
+# Journal file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/xsim\xsim.jou
+# Running On: farmerbee, OS: Windows, CPU Frequency: 3793 MHz, CPU Physical cores: 16, Host memory: 16312 MB
+#-----------------------------------------------------------
+source xsim.dir/cpu7_sim/xsim_script.tcl
+# xsim {cpu7_sim} -autoloadwcfg -tclbatch {D:/desktop/FPGA/Xilinx/RISCV_CPU_7/scripts/run_sim.tcl}
+Time resolution is 1 ps
+source D:/desktop/FPGA/Xilinx/RISCV_CPU_7/scripts/run_sim.tcl
+## log_wave -r /tb_cpu_7inst/*
+## run all
+PASS: reset suppresses commit and stores
+PASS: reference model checked 136 instruction commits
+Coverage ADD=30 SUB=30 AND=25 OR=25 LW=13 SW=2 BEQ=11
+Coverage BEQ_taken=6 BEQ_not_taken=5 negative_branch=3 negative_memory=2 x0_discard=2 LW_x0=1
+PASS: fault scenario 1
+PASS: fault scenario 2
+PASS: fault scenario 3
+PASS: fault scenario 4
+PASS: reset recovers normal execution after fault
+Checked commits=138; random R instructions=96; fault scenarios=4
+ALL TESTS PASSED
+$finish called at time : 1696 ns : File "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/sim/tb_cpu_7inst.sv" Line 440
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Sep  7 17:19:13 2026...

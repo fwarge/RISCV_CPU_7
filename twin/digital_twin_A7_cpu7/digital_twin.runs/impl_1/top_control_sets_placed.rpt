@@ -1,0 +1,92 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
+| Date         : Mon Jul  6 14:24:12 2026
+| Host         : MHW-PC running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file top_control_sets_placed.rpt
+| Design       : top
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    14 |
+|    Minimum number of control sets                        |    14 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    42 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    14 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |     3 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     5 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     3 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     2 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |              79 |           27 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |               8 |            3 |
+| Yes          | No                    | Yes                    |             151 |           51 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------------+----------------------------------------+---------------------------+------------------+----------------+--------------+
+|    Clock Signal    |              Enable Signal             |      Set/Reset Signal     | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------------+----------------------------------------+---------------------------+------------------+----------------+--------------+
+|  CLK_50M_IBUF_BUFG | uart_inst/tx_i_1_n_0                   | twin_controller_inst/E[0] |                1 |              1 |         1.00 |
+|  CLK_50M_IBUF_BUFG | uart_inst/rx_bit_cnt                   | twin_controller_inst/E[0] |                1 |              4 |         4.00 |
+|  CLK_50M_IBUF_BUFG | uart_inst/tx_bit_cnt                   | twin_controller_inst/E[0] |                1 |              4 |         4.00 |
+|  CLK_50M_IBUF_BUFG | twin_controller_inst/send_cnt          | twin_controller_inst/E[0] |                1 |              5 |         5.00 |
+|  CLK_50M_IBUF_BUFG | twin_controller_inst/E[0]              |                           |                3 |              8 |         2.67 |
+|  CLK_50M_IBUF_BUFG | uart_inst/rx_data[7]_i_1_n_0           | twin_controller_inst/E[0] |                5 |              8 |         1.60 |
+|  CLK_50M_IBUF_BUFG | uart_inst/rx_shift_0                   | twin_controller_inst/E[0] |                2 |              8 |         4.00 |
+|  CLK_50M_IBUF_BUFG | uart_inst/tx_busy_reg_0[0]             | twin_controller_inst/E[0] |                5 |              8 |         1.60 |
+|  CLK_50M_IBUF_BUFG | uart_inst/tx_shift                     | twin_controller_inst/E[0] |                2 |              9 |         4.50 |
+|  CLK_50M_IBUF_BUFG | twin_controller_inst/tx_start_reg_0[0] | twin_controller_inst/E[0] |                4 |             13 |         3.25 |
+|  CLK_50M_IBUF_BUFG | uart_inst/rx_cnt_1                     | twin_controller_inst/E[0] |                3 |             13 |         4.33 |
+|  CLK_50M_IBUF_BUFG | uart_inst/rx_ready_cnt[12]_i_1_n_0     | twin_controller_inst/E[0] |                3 |             13 |         4.33 |
+|  CLK_50M_IBUF_BUFG | uart_inst/rx_data_reg[7]_0[0]          | twin_controller_inst/E[0] |               23 |             65 |         2.83 |
+|  CLK_50M_IBUF_BUFG |                                        | twin_controller_inst/E[0] |               27 |             79 |         2.93 |
++--------------------+----------------------------------------+---------------------------+------------------+----------------+--------------+
+
+

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数字孪生状态面板</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>数字孪生状态面板</h1>
+    <div id="status" class="status-line">等待读取...</div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>读取配置</h2>
+      <div class="config-row">
+        <label>
+          每次调用 read 的间隔
+          <select id="refreshInterval">
+            <option value="500">0.5 秒</option>
+            <option value="1000" selected>1 秒</option>
+            <option value="2000">2 秒</option>
+            <option value="3000">3 秒</option>
+            <option value="4000">4 秒</option>
+            <option value="5000">5 秒</option>
+          </select>
+        </label>
+        <button class="primary" type="button" onclick="refreshNow()">立即读取</button>
+        <div id="refreshMeta" class="meta">当前每 1 秒自动读取一次。</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>写入 SW / KEY</h2>
+      <div class="meta">按照设计格式发送 1 字节：最高位是写入值，低 7 位是资源编号。SW0 对应 1，KEY0 对应 65。</div>
+      <div class="write-row">
+        <label>
+          类型
+          <select id="writeTarget">
+            <option value="sw">SW</option>
+            <option value="key">KEY</option>
+          </select>
+        </label>
+        <label>
+          编号
+          <input id="writeIndex" type="number" min="0" max="31" value="0">
+        </label>
+        <label>
+          写入值
+          <div class="segmented">
+            <button id="writeZero" type="button">0</button>
+            <button id="writeOne" class="active" type="button">1</button>
+          </div>
+        </label>
+        <button class="primary" type="button" onclick="sendManualWrite()">发送</button>
+        <div id="writeStatus" class="meta">也可以直接点击下面的 SW/KEY 格子翻转状态。</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>原始返回</h2>
+      <div id="raw" class="meta">-</div>
+      <div id="compat" class="meta">-</div>
+    </section>
+
+    <section class="panel">
+      <h2>SW 开关</h2>
+      <div id="swMeta" class="meta">-</div>
+      <div id="swGrid" class="grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2>KEY 按键</h2>
+      <div id="keyMeta" class="meta">-</div>
+      <div id="keyGrid" class="grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2>LED</h2>
+      <div id="ledMeta" class="meta">-</div>
+      <div id="ledGrid" class="led-grid-custom"></div>
+    </section>
+
+    <section class="panel">
+      <h2>SEG 数字显示</h2>
+      <div id="segDisplayMeta" class="meta">分时复用显示：每组段线通过 CS1/CS2 对应两个数字。</div>
+      <div id="segDisplay" class="seg-display-wrap"></div>
+    </section>
+
+    <section class="panel">
+      <h2>SEG 数码管原始信号</h2>
+      <div id="segMeta" class="meta">-</div>
+      <div id="segGrid" class="seg-wrap"></div>
+    </section>
+  </main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
