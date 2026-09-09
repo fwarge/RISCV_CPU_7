@@ -10,3 +10,4 @@ twin/digital_twin_A7_cpu7/digital_twin.runs/.jobs/vrs_config_*.xml
 __pycache__/
 *.pyc
 .idea/
+tmp/
