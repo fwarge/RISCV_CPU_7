@@ -1,8 +1,12 @@
 # Reproducible transient outputs created by current automation.
 build/xsim/xsim_*.backup.jou
 build/xsim/xsim_*.backup.log
+build/twin_xsim/
 logs/twin_implementation.jou
 logs/twin_implementation.log
+logs/twin_xelab.log
+logs/twin_xsim_run.log
+logs/twin_xvlog.log
 twin/digital_twin_A7_cpu7/digital_twin.runs/impl_2/
 twin/digital_twin_A7_cpu7/digital_twin.runs/.jobs/vrs_config_*.xml
 
