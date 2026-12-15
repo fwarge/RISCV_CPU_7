@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>管理端与 18 字节协议单元测试</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; }
+    body {
+      background: #07101f;
+      color: #f8fafc;
+      font-family: "Cascadia Mono", "Microsoft YaHei UI", monospace;
+      overflow: hidden;
+    }
+    .bar {
+      height: 74px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 0 30px;
+      background: #162236;
+      border-bottom: 1px solid #334155;
+    }
+    .dots { display: flex; gap: 10px; }
+    .dot { width: 13px; height: 13px; border-radius: 50%; }
+    .red { background: #ff5f57; }
+    .yellow { background: #ffbd2e; }
+    .green { background: #28c840; }
+    h1 { margin: 0; font: 700 25px/1 "Microsoft YaHei UI", sans-serif; }
+    .meta { margin-left: auto; color: #93c5fd; font: 16px/1 "Microsoft YaHei UI", sans-serif; }
+    .content { padding: 30px 38px 112px; font-size: 17px; line-height: 1.58; }
+    .line { white-space: pre; }
+    .ok { color: #86efac; font-weight: 700; }
+    .sep { color: #64748b; margin: 15px 0 8px; }
+    .summary { margin-top: 8px; color: #e2e8f0; }
+    .success { color: #4ade80; font-weight: 700; margin-top: 10px; }
+    .badge {
+      position: absolute;
+      right: 34px;
+      bottom: 28px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      background: #0f766e;
+      color: white;
+      font: 700 17px/1.2 "Microsoft YaHei UI", sans-serif;
+      box-shadow: 0 8px 26px rgba(15, 118, 110, .28);
+    }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+    <h1>管理端与 18 字节协议单元测试</h1>
+    <div class="meta">15 项测试 · 2026-09-10</div>
+  </header>
+  <main class="content">
+    <div class="line">test_health_reports_bridge_configuration (test_app.AppTest.test_health_reports_bridge_configuration) ... <span class="ok">ok</span></div>
+    <div class="line">test_invalid_write_is_rejected (test_app.AppTest.test_invalid_write_is_rejected) ... <span class="ok">ok</span></div>
+    <div class="line">test_read_connection_failure_is_visible (test_app.AppTest.test_read_connection_failure_is_visible) ... <span class="ok">ok</span></div>
+    <div class="line">test_read_success (test_app.AppTest.test_read_success) ... <span class="ok">ok</span></div>
+    <div class="line">test_write_connection_failure_is_visible (test_app.AppTest.test_write_connection_failure_is_visible) ... <span class="ok">ok</span></div>
+    <div class="line">test_write_success (test_app.AppTest.test_write_success) ... <span class="ok">ok</span></div>
+    <div class="line">test_connection_failure_is_not_replaced_with_zero_frame (test_hardware.HardwareTest.test_connection_failure_is_not_replaced_with_zero_frame) ... <span class="ok">ok</span></div>
+    <div class="line">test_connection_settings_are_explicit (test_hardware.HardwareTest.test_connection_settings_are_explicit) ... <span class="ok">ok</span></div>
+    <div class="line">test_read_frame_collects_partial_tcp_reads (test_hardware.HardwareTest.test_read_frame_collects_partial_tcp_reads) ... <span class="ok">ok</span></div>
+    <div class="line">test_read_frame_rejects_incomplete_response (test_hardware.HardwareTest.test_read_frame_rejects_incomplete_response) ... <span class="ok">ok</span></div>
+    <div class="line">test_send_data_does_not_wait_for_status_frame (test_hardware.HardwareTest.test_send_data_does_not_wait_for_status_frame) ... <span class="ok">ok</span></div>
+    <div class="line">test_socket_timeout_is_reported (test_hardware.HardwareTest.test_socket_timeout_is_reported) ... <span class="ok">ok</span></div>
+    <div class="line">test_build_write_command_boundaries (test_protocol.ProtocolTest.test_build_write_command_boundaries) ... <span class="ok">ok</span></div>
+    <div class="line">test_parse_rejects_wrong_frame_length (test_protocol.ProtocolTest.test_parse_rejects_wrong_frame_length) ... <span class="ok">ok</span></div>
+    <div class="line">test_parse_status_frame (test_protocol.ProtocolTest.test_parse_status_frame) ... <span class="ok">ok</span></div>
+    <div class="sep">----------------------------------------------------------------------</div>
+    <div class="summary">Ran 15 tests in 0.035s</div>
+    <div class="success">OK</div>
+  </main>
+  <div class="badge">15 项测试全部通过</div>
+</body>
+</html>

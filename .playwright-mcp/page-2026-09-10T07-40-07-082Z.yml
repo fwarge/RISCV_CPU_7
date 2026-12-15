@@ -1,0 +1,37 @@
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - heading "实现后 MAX SDF 时序仿真通过" [level=1] [ref=f2e4]
+      - generic [ref=f2e5]: Vivado XSim 2023.2 · top_post_impl_timesim.v · simprims_ver
+    - generic [ref=f2e6]: SDF TIMING PASS
+  - main [ref=f2e7]:
+    - generic [ref=f2e8]:
+      - generic [ref=f2e9]: "INFO: [XSIM 43-3452] SDF backannotation was successful"
+      - generic [ref=f2e10]: "root module: /tb_post_impl_timesim/dut"
+      - generic [ref=f2e11]: Compiling module simprims_ver.RAMS64E
+      - generic [ref=f2e12]: Built simulation snapshot post_impl_cpu7_sim
+      - generic [ref=f2e13]: "PASS: initial PC mode LED=00000024"
+      - generic [ref=f2e14]: "PASS: last writeback mode LED=0000000f"
+      - generic [ref=f2e15]: "PASS: CPU status mode LED=00000046"
+      - generic [ref=f2e16]: "PASS: bounded SDF timing smoke test completed"
+      - generic [ref=f2e17]: POST-IMPLEMENTATION TIMING SIMULATION PASSED
+      - generic [ref=f2e18]: "$finish called at time : 3132990 ns"
+      - generic [ref=f2e19]: elapsed = 00:17:28 · exit code = 0
+    - complementary [ref=f2e20]:
+      - heading "验证摘要" [level=2] [ref=f2e21]
+      - generic [ref=f2e22]:
+        - generic [ref=f2e23]: SDF 延迟角
+        - generic [ref=f2e24]: MAX
+      - generic [ref=f2e25]:
+        - generic [ref=f2e26]: 初始 PC
+        - generic [ref=f2e27]: "0x00000024"
+      - generic [ref=f2e28]:
+        - generic [ref=f2e29]: 最后写回值
+        - generic [ref=f2e30]: "0x0000000F"
+      - generic [ref=f2e31]:
+        - generic [ref=f2e32]: CPU 状态
+        - generic [ref=f2e33]: "0x00000046"
+      - generic [ref=f2e34]:
+        - generic [ref=f2e35]: 仿真结束时间
+        - generic [ref=f2e36]: 2026-09-10 15:37:06
+      - generic [ref=f2e37]: 完整 18 字节状态帧、32 位 SW 镜像与 KEY0 复位由已通过的数字孪生 RTL 封装仿真和 FPGA8 真板验证承担；本图仅陈述实现后 SDF 冒烟测试范围。

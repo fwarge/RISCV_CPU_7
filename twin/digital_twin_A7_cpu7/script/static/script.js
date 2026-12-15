@@ -65,7 +65,7 @@ let selectedWriteValue = 1;
 
     function refreshNow() {
       if (refreshTimer) clearTimeout(refreshTimer);
-      refresh();
+      return refresh();
     }
 
   function bitCell(label, value, options = {}) {
@@ -232,7 +232,7 @@ let selectedWriteValue = 1;
         const parsed = data.parsed;
         lastParsed = parsed;
 
-        status.textContent = `已更新：${data.updated_at}`;
+        status.textContent = `已更新：${data.updated_at}，完整回读 ${data.frame_length} 字节`;
         document.getElementById("raw").textContent = parsed.raw_hex;
         document.getElementById("compat").innerHTML =
           `SW 高 32 位补 0：${parsed.compat.sw_high_zero ? "是" : "<span class='warning'>否</span>"}，` +

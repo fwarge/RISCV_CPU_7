@@ -59,6 +59,8 @@ artifacts/digital_twin/cpu7_digital_twin_routed.dcp
 
 最后一次实现结果为 50 MHz、WNS `+3.862 ns`、WHS `+0.169 ns`、0 个时序失败端点、0 个布线错误和 0 个 DRC Error。官方模板仍有 1 条 `CFGBVS-1` 配置电压属性警告，以及 UART/虚拟外设端口未设置 I/O delay；内部未约束时序端点为 0。详细记录见 `reports/twin/implementation/IMPLEMENTATION_SUMMARY.md`。
 
+执行 `powershell -ExecutionPolicy Bypass -File scripts\run_post_impl_sim.ps1` 可运行实现后 MAX SDF 时序冒烟仿真。当前网表已使用 `simprims_ver` 正确加载 `RAMS64E`，SDF 回标成功，PC、最后写回值和 CPU 状态三个 9600 baud 模式检查全部通过，记录见 `reports/twin/simulation/POST_IMPL_TIMING_SIMULATION.md`。
+
 ## 图形界面
 
 先双击 `create_project.bat`，成功后打开 `build/vivado/cpu7.xpr`。设计顶层已经设置为 `miniRV_SoC`，仿真顶层已经设置为 `tb_cpu_7inst`。在 Vivado 中点击 `Run Simulation -> Run Behavioral Simulation`，再在 Tcl Console 输入 `run all`。
@@ -67,4 +69,4 @@ artifacts/digital_twin/cpu7_digital_twin_routed.dcp
 
 TestBench 使用独立参考模型逐周期核对 PC、寄存器写回、数据存储器和调试接口，并覆盖七条指令、数据依赖、32位回绕、x0写入丢弃、正负立即数、BEQ采取/不采取/向后跳转、复位副作用门控，以及非法指令和非对齐访问停机。
 
-这是七条基础指令版本。当前已经完成官方 A7 数字孪生模板接入、封装功能仿真、综合、实现和比特流生成；本地管理端的断线、短帧、超时及协议路径已通过 13 项离线测试。2026-09-10 已使用官方 FPGA 自动烧录工具在 FPGA8 上完成实际烧录，并通过 PC、最后写回值、CPU 状态、SW 镜像和 KEY0 复位交互验证，记录见 `reports/twin/REMOTE_VALIDATION_2026-09-10.md`。本次实测使用官方工具的本地代理 `http://127.0.0.1:5003/`，独立管理端 `5000/2003` 路径尚未单独实测。比赛最终版本还需按最新命题要求扩展指令并运行官方 Trace。
+这是七条基础指令版本。当前已经完成官方 A7 数字孪生模板接入、封装功能仿真、综合、实现和比特流生成；本地管理端的断线、短帧、超时、配置与协议路径已通过 15 项离线测试。2026-09-10 已使用官方 FPGA 自动烧录工具在 FPGA8 上完成实际烧录，并通过 PC、最后写回值、CPU 状态、SW 镜像和 KEY0 复位交互验证，记录见 `reports/twin/REMOTE_VALIDATION_2026-09-10.md`。本次实测使用官方工具的本地代理 `http://127.0.0.1:5003/`，独立管理端 `5000/2003` 路径尚未单独实测。本轮按指定范围保持七指令版本，未进行 24 条指令扩充或 Trace 测试。

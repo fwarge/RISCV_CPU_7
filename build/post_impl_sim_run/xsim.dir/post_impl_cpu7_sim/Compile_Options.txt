@@ -1,0 +1,1 @@
+"tb_post_impl_timesim" "glbl" -s "post_impl_cpu7_sim" --debug "typical" --sdfmax "/tb_post_impl_timesim/dut=D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/post_impl_sim/top_post_impl_timesim.sdf" -L "simprims_ver" -L "secureip" 

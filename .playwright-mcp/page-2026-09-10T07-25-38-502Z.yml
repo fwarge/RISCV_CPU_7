@@ -1,0 +1,44 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - heading "布线完成状态与实现产物校验" [level=1] [ref=f1e3]
+    - paragraph [ref=f1e4]: Vivado 2023.2 · xc7a35tfgg484-2 · 2026-09-10
+  - main [ref=f1e5]:
+    - generic [ref=f1e6]:
+      - heading "Design Route Status" [level=2] [ref=f1e7]
+      - table [ref=f1e8]:
+        - rowgroup [ref=f1e9]:
+          - row [ref=f1e10]:
+            - cell "Logical nets" [ref=f1e11]
+            - cell "3139" [ref=f1e12]
+          - row [ref=f1e13]:
+            - cell "Nets not needing routing" [ref=f1e14]
+            - cell "1141" [ref=f1e15]
+          - row [ref=f1e16]:
+            - cell "Internally routed nets" [ref=f1e17]
+            - cell "1141" [ref=f1e18]
+          - row [ref=f1e19]:
+            - cell "Routable nets" [ref=f1e20]
+            - cell "1998" [ref=f1e21]
+          - row [ref=f1e22]:
+            - cell "Fully routed nets" [ref=f1e23]
+            - cell "1998" [ref=f1e24]
+          - row [ref=f1e25]:
+            - cell "Nets with routing errors" [ref=f1e26]
+            - cell "0" [ref=f1e27]
+          - row [ref=f1e28]:
+            - cell "DRC" [ref=f1e29]
+            - cell "0 Error / 1 Warning" [ref=f1e30]
+    - generic [ref=f1e31]:
+      - heading "SHA-256 校验" [level=2] [ref=f1e32]
+      - generic [ref=f1e33]:
+        - generic [ref=f1e34]: cpu7_digital_twin.bit
+        - generic [ref=f1e35]: 2,192,111 bytes · 2026-09-09 21:43:35 +08:00
+        - generic [ref=f1e36]: 32F973A43E363A9BE04BC347C3CA481DCD3A96DB4CAC5D204774EA8BDC09041E
+      - generic [ref=f1e37]:
+        - generic [ref=f1e38]: cpu7_digital_twin_routed.dcp
+        - generic [ref=f1e39]: 1,161,912 bytes · 2026-09-09 21:43:56 +08:00
+        - generic [ref=f1e40]: DE50C944B2AA4D919CCAB488F92DF82C66A53836AE62AFED61C0054B7BD10BAF
+  - contentinfo [ref=f1e41]:
+    - generic [ref=f1e42]: 1998 / 1998 Fully Routed
+    - generic [ref=f1e43]: 0 Routing Errors
+    - generic [ref=f1e44]: reports/CPU7_route_status.rpt · ARTIFACT_CHECKSUMS.md

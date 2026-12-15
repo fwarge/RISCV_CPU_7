@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Thu Sep 10 16:26:39 2026
+# Process ID: 32876
+# Current directory: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/post_impl_wave_capture
+# Command line: xsim.exe -log post_impl_cpu7_wave_capture.log -mode tcl -source {xsim.dir/post_impl_cpu7_sim/xsim_script.tcl}
+# Log file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/post_impl_wave_capture/post_impl_cpu7_wave_capture.log
+# Journal file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/post_impl_wave_capture\xsim.jou
+# Running On: farmerbee, OS: Windows, CPU Frequency: 3793 MHz, CPU Physical cores: 16, Host memory: 16312 MB
+#-----------------------------------------------------------
+source xsim.dir/post_impl_cpu7_sim/xsim_script.tcl
+# xsim {post_impl_cpu7_sim} -wdb {post_impl_cpu7_wave_capture.wdb} -autoloadwcfg -tclbatch {D:\desktop\FPGA\Xilinx\RISCV_CPU_7\scripts\run_post_impl_sim.tcl}
+Time resolution is 1 ps
+source {D:desktopFPGAXilinxRISCV_CPU_7scriptsun_post_impl_sim.tcl}
+couldn't read file "D:desktopFPGAXilinxRISCV_CPU_7scriptsun_post_impl_sim.tcl": no such file or directory
+xsim% exit
+INFO: [Common 17-206] Exiting xsim at Thu Sep 10 16:27:11 2026...

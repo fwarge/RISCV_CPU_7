@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Thu Sep 10 19:09:39 2026
+# Process ID: 40308
+# Current directory: D:/desktop/FPGA/Xilinx/RISCV_CPU_7
+# Command line: vivado.exe -mode gui -source D:\desktop\FPGA\Xilinx\RISCV_CPU_7\scripts\open_rtl_wave_gui.tcl
+# Log file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/vivado.log
+# Journal file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7\vivado.jou
+# Running On: farmerbee, OS: Windows, CPU Frequency: 3793 MHz, CPU Physical cores: 16, Host memory: 16312 MB
+#-----------------------------------------------------------
+start_gui
+source {D:\desktop\FPGA\Xilinx\RISCV_CPU_7\scripts\open_rtl_wave_gui.tcl}

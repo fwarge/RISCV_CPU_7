@@ -1,7 +1,7 @@
-Running: xsim.dir/cpu7_sim/xsimk.exe -simmode gui -wdb cpu7_sim.wdb -simrunnum 0 -socket 63678
+Running: xsim.dir/cpu7_sim/xsimk.exe -simmode gui -wdb cpu7_sim.wdb -simrunnum 0 -socket 65099
 Design successfully loaded
-Design Loading Memory Usage: 9744 KB (Peak: 9744 KB)
-Design Loading CPU Usage: 31 ms
+Design Loading Memory Usage: 9756 KB (Peak: 9756 KB)
+Design Loading CPU Usage: 15 ms
 Simulation completed
-Simulation Memory Usage: 11508 KB (Peak: 11508 KB)
+Simulation Memory Usage: 10756 KB (Peak: 10756 KB)
 Simulation CPU Usage: 31 ms

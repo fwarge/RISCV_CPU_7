@@ -1,8 +1,15 @@
 from flask import Flask, jsonify, render_template, request
+import os
 import time
 
 # 从我们拆分出来的模块中导入逻辑
-from hardware import read_frame, send_data, STATUS_CMD, STATUS_FRAME_LEN
+from hardware import (
+    STATUS_CMD,
+    STATUS_FRAME_LEN,
+    get_connection_settings,
+    read_frame,
+    send_data,
+)
 from protocol import parse_status_frame, build_write_command
 
 app = Flask(__name__)
@@ -12,6 +19,14 @@ def index():
     # 注意：使用 render_template 需要 index.html 放在 /templates 文件夹下
     return render_template("index.html")
 
+
+@app.route("/health", methods=["GET"])
+def health():
+    return jsonify({
+        "success": True,
+        "bridge": get_connection_settings(),
+    })
+
 @app.route("/read", methods=["GET"])
 def read():
     try:
@@ -20,6 +35,7 @@ def read():
         return jsonify({
             "success": True,
             "parsed": parsed,
+            "frame_length": len(frame),
             "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
         })
     except Exception as e:
@@ -44,4 +60,17 @@ def write_state():
         return jsonify({"success": False, "error": str(e)})
 
 if __name__ == "__main__":
-    app.run(debug=True, use_reloader=False)
+    web_host = os.environ.get("TWIN_WEB_HOST", "127.0.0.1")
+    web_port = int(os.environ.get("TWIN_WEB_PORT", "5000"))
+    web_debug = os.environ.get("TWIN_WEB_DEBUG", "0").strip().lower() in {
+        "1",
+        "true",
+        "yes",
+        "on",
+    }
+    app.run(
+        host=web_host,
+        port=web_port,
+        debug=web_debug,
+        use_reloader=False,
+    )

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>实现后 MAX SDF 时序仿真通过</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; }
+    body { background: #07101f; color: #f8fafc; font-family: "Microsoft YaHei UI", sans-serif; overflow: hidden; }
+    header { height: 112px; padding: 24px 38px; background: #162236; border-bottom: 1px solid #334155; display: flex; align-items: center; }
+    h1 { margin: 0 0 8px; font-size: 29px; }
+    .sub { color: #93c5fd; font: 15px/1.3 "Cascadia Mono", monospace; }
+    .pass { margin-left: auto; padding: 12px 18px; border-radius: 999px; background: #065f46; color: #d1fae5; font-weight: 700; }
+    main { display: grid; grid-template-columns: 1.18fr .82fr; gap: 24px; padding: 28px 38px; }
+    .terminal, .card { border: 1px solid #334155; border-radius: 14px; background: #0b1424; }
+    .terminal { padding: 24px; font: 16px/1.65 "Cascadia Mono", monospace; }
+    .line { white-space: pre-wrap; }
+    .dim { color: #94a3b8; }
+    .info { color: #7dd3fc; }
+    .good { color: #4ade80; font-weight: 700; }
+    .card { padding: 24px; }
+    h2 { margin: 0 0 18px; font-size: 21px; color: #bfdbfe; }
+    .metric { padding: 14px 0; border-bottom: 1px solid #27364a; }
+    .metric:last-of-type { border-bottom: 0; }
+    .label { color: #94a3b8; font-size: 14px; margin-bottom: 6px; }
+    .value { font: 700 20px/1.25 "Cascadia Mono", monospace; color: #f8fafc; }
+    .note { margin-top: 21px; padding: 15px; border-radius: 10px; background: #172235; color: #cbd5e1; font-size: 14px; line-height: 1.65; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>实现后 MAX SDF 时序仿真通过</h1>
+      <div class="sub">Vivado XSim 2023.2 · top_post_impl_timesim.v · simprims_ver</div>
+    </div>
+    <div class="pass">SDF TIMING PASS</div>
+  </header>
+  <main>
+    <section class="terminal">
+      <div class="line info">INFO: [XSIM 43-3452] SDF backannotation was successful</div>
+      <div class="line dim">root module: /tb_post_impl_timesim/dut</div>
+      <div class="line info">Compiling module simprims_ver.RAMS64E</div>
+      <div class="line info">Built simulation snapshot post_impl_cpu7_sim</div>
+      <br>
+      <div class="line good">PASS: initial PC mode LED=00000024</div>
+      <div class="line good">PASS: last writeback mode LED=0000000f</div>
+      <div class="line good">PASS: CPU status mode LED=00000046</div>
+      <div class="line good">PASS: bounded SDF timing smoke test completed</div>
+      <br>
+      <div class="line good">POST-IMPLEMENTATION TIMING SIMULATION PASSED</div>
+      <div class="line dim">$finish called at time : 3132990 ns</div>
+      <div class="line dim">elapsed = 00:17:28 · exit code = 0</div>
+    </section>
+    <aside class="card">
+      <h2>验证摘要</h2>
+      <div class="metric"><div class="label">SDF 延迟角</div><div class="value">MAX</div></div>
+      <div class="metric"><div class="label">初始 PC</div><div class="value">0x00000024</div></div>
+      <div class="metric"><div class="label">最后写回值</div><div class="value">0x0000000F</div></div>
+      <div class="metric"><div class="label">CPU 状态</div><div class="value">0x00000046</div></div>
+      <div class="metric"><div class="label">仿真结束时间</div><div class="value">2026-09-10 15:37:06</div></div>
+      <div class="note">完整 18 字节状态帧、32 位 SW 镜像与 KEY0 复位由已通过的数字孪生 RTL 封装仿真和 FPGA8 真板验证承担；本图仅陈述实现后 SDF 冒烟测试范围。</div>
+    </aside>
+  </main>
+</body>
+</html>

@@ -1,0 +1,24 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - heading "管理端与 18 字节协议单元测试" [level=1] [ref=e7]
+    - generic [ref=e8]: 15 项测试 · 2026-09-10
+  - main [ref=e9]:
+    - generic [ref=e10]: test_health_reports_bridge_configuration (test_app.AppTest.test_health_reports_bridge_configuration) ... ok
+    - generic [ref=e11]: test_invalid_write_is_rejected (test_app.AppTest.test_invalid_write_is_rejected) ... ok
+    - generic [ref=e12]: test_read_connection_failure_is_visible (test_app.AppTest.test_read_connection_failure_is_visible) ... ok
+    - generic [ref=e13]: test_read_success (test_app.AppTest.test_read_success) ... ok
+    - generic [ref=e14]: test_write_connection_failure_is_visible (test_app.AppTest.test_write_connection_failure_is_visible) ... ok
+    - generic [ref=e15]: test_write_success (test_app.AppTest.test_write_success) ... ok
+    - generic [ref=e16]: test_connection_failure_is_not_replaced_with_zero_frame (test_hardware.HardwareTest.test_connection_failure_is_not_replaced_with_zero_frame) ... ok
+    - generic [ref=e17]: test_connection_settings_are_explicit (test_hardware.HardwareTest.test_connection_settings_are_explicit) ... ok
+    - generic [ref=e18]: test_read_frame_collects_partial_tcp_reads (test_hardware.HardwareTest.test_read_frame_collects_partial_tcp_reads) ... ok
+    - generic [ref=e19]: test_read_frame_rejects_incomplete_response (test_hardware.HardwareTest.test_read_frame_rejects_incomplete_response) ... ok
+    - generic [ref=e20]: test_send_data_does_not_wait_for_status_frame (test_hardware.HardwareTest.test_send_data_does_not_wait_for_status_frame) ... ok
+    - generic [ref=e21]: test_socket_timeout_is_reported (test_hardware.HardwareTest.test_socket_timeout_is_reported) ... ok
+    - generic [ref=e22]: test_build_write_command_boundaries (test_protocol.ProtocolTest.test_build_write_command_boundaries) ... ok
+    - generic [ref=e23]: test_parse_rejects_wrong_frame_length (test_protocol.ProtocolTest.test_parse_rejects_wrong_frame_length) ... ok
+    - generic [ref=e24]: test_parse_status_frame (test_protocol.ProtocolTest.test_parse_status_frame) ... ok
+    - generic [ref=e25]: "----------------------------------------------------------------------"
+    - generic [ref=e26]: Ran 15 tests in 0.035s
+    - generic [ref=e27]: OK
+  - generic [ref=e28]: 15 项测试全部通过

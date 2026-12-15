@@ -51,8 +51,9 @@ IMEM 被优化为 1024 x 17，并映射到 1 个 RAMB18E1；DMEM 保持 1K x 32 
 - 1 条 `LUTAR-1` 来自官方平台外壳 `twin_controller/top` 的异步复位结构。
 - 128 条 `SYNTH-5` 对应自研 DMEM 按异步读要求映射为分布式 RAM，属于预期结果。
 
-## 后续边界
+## 后续状态（2026-09-10 更新）
 
-- 本次没有运行实现、布局布线或生成新比特流。
-- 复制模板中的 `digital_twin.runs/impl_1/top.bit` 是 2026-07-06 的旧模板产物，不包含当前 CPU，禁止下载使用。
-- 当前工程已自动建立并选中与 `synth_cpu7` 关联的 `impl_2`，但尚未启动。下一步应运行这个新实现并检查 route DRC、WNS/TNS、hold 和未约束路径，再决定是否生成比特流。
+- 本记录中的综合数据仍对应 `synth_cpu7`；后续已完成与其关联的 `impl_2` 布局布线和比特流生成。
+- `impl_2` 最终结果为 WNS `+3.862 ns`、WHS `+0.169 ns`、0 个时序失败端点、0 个布线错误和 0 个 DRC Error，详见 `implementation/IMPLEMENTATION_SUMMARY.md`。
+- 当前有效产物为 `artifacts/digital_twin/cpu7_digital_twin.bit` 和 `artifacts/digital_twin/cpu7_digital_twin_routed.dcp`；模板中的 `digital_twin.runs/impl_1/top.bit` 是 2026-07-06 的旧产物，不包含当前 CPU，禁止下载使用。
+- 2026-09-10 已在 FPGA8 上完成当前比特流的远程烧录和 PC、最后写回值、CPU 状态、SW 镜像、KEY0 复位交互验证，详见 `REMOTE_VALIDATION_2026-09-10.md`。

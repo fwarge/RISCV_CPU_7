@@ -1,9 +1,10 @@
+import os
 import socket
 
-SERVER_IP = '192.168.2.200' # 确保指向服务端机器的 IP
-SERVER_PORT = 2003
-CONNECT_TIMEOUT_SECONDS = 3.0
-READ_TIMEOUT_SECONDS = 3.0
+SERVER_IP = os.environ.get("TWIN_SERVER_IP", "192.168.2.200").strip() or "192.168.2.200" # 确保指向服务端机器的 IP
+SERVER_PORT = int(os.environ.get("TWIN_SERVER_PORT", "2003"))
+CONNECT_TIMEOUT_SECONDS = float(os.environ.get("TWIN_CONNECT_TIMEOUT", "3.0"))
+READ_TIMEOUT_SECONDS = float(os.environ.get("TWIN_READ_TIMEOUT", "3.0"))
 
 # 保持你原有的常量定义，确保 Flask 逻辑正常引用
 STATUS_CMD = b"\x80"
@@ -11,6 +12,15 @@ STATUS_FRAME_LEN = 18
 
 class TwinConnectionError(ConnectionError):
     pass
+
+
+def get_connection_settings():
+    return {
+        "server_ip": SERVER_IP,
+        "server_port": SERVER_PORT,
+        "connect_timeout_seconds": CONNECT_TIMEOUT_SECONDS,
+        "read_timeout_seconds": READ_TIMEOUT_SECONDS,
+    }
 
 
 def _recv_exact(sock, length):

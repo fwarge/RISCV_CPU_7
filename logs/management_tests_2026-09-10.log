@@ -1,0 +1,18 @@
+test_invalid_write_is_rejected (test_app.AppTest.test_invalid_write_is_rejected) ... ok
+test_read_connection_failure_is_visible (test_app.AppTest.test_read_connection_failure_is_visible) ... ok
+test_read_success (test_app.AppTest.test_read_success) ... ok
+test_write_connection_failure_is_visible (test_app.AppTest.test_write_connection_failure_is_visible) ... ok
+test_write_success (test_app.AppTest.test_write_success) ... ok
+test_connection_failure_is_not_replaced_with_zero_frame (test_hardware.HardwareTest.test_connection_failure_is_not_replaced_with_zero_frame) ... ok
+test_read_frame_collects_partial_tcp_reads (test_hardware.HardwareTest.test_read_frame_collects_partial_tcp_reads) ... ok
+test_read_frame_rejects_incomplete_response (test_hardware.HardwareTest.test_read_frame_rejects_incomplete_response) ... ok
+test_send_data_does_not_wait_for_status_frame (test_hardware.HardwareTest.test_send_data_does_not_wait_for_status_frame) ... ok
+test_socket_timeout_is_reported (test_hardware.HardwareTest.test_socket_timeout_is_reported) ... ok
+test_build_write_command_boundaries (test_protocol.ProtocolTest.test_build_write_command_boundaries) ... ok
+test_parse_rejects_wrong_frame_length (test_protocol.ProtocolTest.test_parse_rejects_wrong_frame_length) ... ok
+test_parse_status_frame (test_protocol.ProtocolTest.test_parse_status_frame) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.012s
+
+OK

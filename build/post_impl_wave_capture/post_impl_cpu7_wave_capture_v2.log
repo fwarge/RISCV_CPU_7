@@ -1,0 +1,33 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Thu Sep 10 16:27:56 2026
+# Process ID: 46520
+# Current directory: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/post_impl_wave_capture
+# Command line: xsim.exe -log post_impl_cpu7_wave_capture_v2.log -mode tcl -source {xsim.dir/post_impl_cpu7_sim/xsim_script.tcl}
+# Log file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/post_impl_wave_capture/post_impl_cpu7_wave_capture_v2.log
+# Journal file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/post_impl_wave_capture\xsim.jou
+# Running On: farmerbee, OS: Windows, CPU Frequency: 3793 MHz, CPU Physical cores: 16, Host memory: 16312 MB
+#-----------------------------------------------------------
+source xsim.dir/post_impl_cpu7_sim/xsim_script.tcl
+# xsim {post_impl_cpu7_sim} -wdb {post_impl_cpu7_wave_capture_v2.wdb} -autoloadwcfg -tclbatch {D:/desktop/FPGA/Xilinx/RISCV_CPU_7/scripts/run_post_impl_sim.tcl}
+Time resolution is 1 ps
+source D:/desktop/FPGA/Xilinx/RISCV_CPU_7/scripts/run_post_impl_sim.tcl
+## log_wave /tb_post_impl_timesim/uart_rx
+## log_wave /tb_post_impl_timesim/uart_tx
+## log_wave /tb_post_impl_timesim/virtual_led
+## log_wave /tb_post_impl_timesim/virtual_seg
+## log_wave /tb_post_impl_timesim/status_frame
+## run all
+PASS: initial PC mode LED=00000024
+PASS: last writeback mode LED=0000000f
+PASS: CPU status mode LED=00000046
+PASS: bounded SDF timing smoke test completed
+POST-IMPLEMENTATION TIMING SIMULATION PASSED
+$finish called at time : 3132990 ns : File "D:/desktop/FPGA/Xilinx/RISCV_CPU_7/sim/tb_post_impl_timesim.sv" Line 100
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:16:25 . Memory (MB): peak = 222.227 ; gain = 0.000
+## quit
+INFO: xsimkernel Simulation Memory Usage: 75524 KB (Peak: 75524 KB), Simulation CPU Usage: 978984 ms
+INFO: [Common 17-206] Exiting xsim at Thu Sep 10 16:44:24 2026...

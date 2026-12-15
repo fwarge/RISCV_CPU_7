@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Thu Sep 10 13:34:20 2026
+# Process ID: 56976
+# Current directory: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/post_impl_sim_run
+# Command line: xsim.exe -mode tcl -source {xsim.dir/post_impl_cpu7_sim/xsim_script.tcl}
+# Log file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/post_impl_sim_run/xsim.log
+# Journal file: D:/desktop/FPGA/Xilinx/RISCV_CPU_7/build/post_impl_sim_run\xsim.jou
+# Running On: farmerbee, OS: Windows, CPU Frequency: 3793 MHz, CPU Physical cores: 16, Host memory: 16312 MB
+#-----------------------------------------------------------
+source xsim.dir/post_impl_cpu7_sim/xsim_script.tcl
+# xsim {post_impl_cpu7_sim} -autoloadwcfg -tclbatch {D:/desktop/FPGA/Xilinx/RISCV_CPU_7/scripts/run_post_impl_sim.tcl}
+Time resolution is 1 ps
+source D:/desktop/FPGA/Xilinx/RISCV_CPU_7/scripts/run_post_impl_sim.tcl
+## log_wave -r /tb_post_impl_timesim/*
+log_wave: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 222.738 ; gain = 0.824
+## run all
+PASS: initial PC mode LED=00000024

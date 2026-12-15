@@ -10,6 +10,24 @@ class AppTest(unittest.TestCase):
         app.app.config.update(TESTING=True)
         self.client = app.app.test_client()
 
+    @patch(
+        "app.get_connection_settings",
+        return_value={
+            "server_ip": "192.0.2.1",
+            "server_port": 2003,
+            "connect_timeout_seconds": 3.0,
+            "read_timeout_seconds": 3.0,
+        },
+    )
+    def test_health_reports_bridge_configuration(self, get_connection_settings):
+        response = self.client.get("/health")
+        payload = response.get_json()
+
+        self.assertTrue(payload["success"])
+        self.assertEqual(payload["bridge"]["server_ip"], "192.0.2.1")
+        self.assertEqual(payload["bridge"]["server_port"], 2003)
+        get_connection_settings.assert_called_once_with()
+
     @patch("app.read_frame", return_value=bytes(18))
     def test_read_success(self, read_frame):
         response = self.client.get("/read")
@@ -17,6 +35,7 @@ class AppTest(unittest.TestCase):
 
         self.assertTrue(payload["success"])
         self.assertEqual(payload["parsed"]["raw_hex"], " ".join(["00"] * 18))
+        self.assertEqual(payload["frame_length"], 18)
         read_frame.assert_called_once_with(app.STATUS_CMD, app.STATUS_FRAME_LEN)
 
     @patch("app.read_frame")

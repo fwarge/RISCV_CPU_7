@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>布线完成状态与实现产物校验</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; }
+    body { background: #eef3f8; color: #10233f; font-family: "Microsoft YaHei UI", sans-serif; overflow: hidden; }
+    header { height: 126px; padding: 28px 48px; background: #153b66; color: white; }
+    h1 { margin: 0 0 10px; font-size: 31px; }
+    header p { margin: 0; color: #bfdbfe; font-family: "Cascadia Mono", monospace; }
+    main { display: grid; grid-template-columns: .9fr 1.1fr; gap: 28px; padding: 32px 48px; }
+    section { background: white; border: 1px solid #d6e0eb; border-radius: 16px; padding: 26px 28px; box-shadow: 0 8px 26px rgba(30, 64, 100, .08); }
+    h2 { margin: 0 0 22px; font-size: 23px; color: #153b66; }
+    table { width: 100%; border-collapse: collapse; font-size: 18px; }
+    th, td { padding: 12px 10px; border-bottom: 1px solid #e5edf5; text-align: left; }
+    th:last-child, td:last-child { text-align: right; font-family: "Cascadia Mono", monospace; }
+    .good { color: #047857; font-weight: 700; }
+    .warn { color: #a16207; font-weight: 700; }
+    .artifact { margin-bottom: 24px; }
+    .name { font: 700 17px/1.4 "Cascadia Mono", monospace; color: #183c63; }
+    .meta { margin: 7px 0 9px; color: #52677f; font-size: 15px; }
+    .hash { padding: 13px 15px; background: #07101f; border-radius: 8px; color: #86efac; font: 15px/1.55 "Cascadia Mono", monospace; overflow-wrap: anywhere; }
+    footer { display: flex; gap: 16px; padding: 0 48px; }
+    .badge { padding: 12px 18px; border-radius: 999px; background: #dcfce7; color: #047857; font-weight: 700; }
+    .source { margin-left: auto; align-self: center; color: #52677f; font: 14px/1.3 "Cascadia Mono", monospace; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>布线完成状态与实现产物校验</h1>
+    <p>Vivado 2023.2 · xc7a35tfgg484-2 · 2026-09-10</p>
+  </header>
+  <main>
+    <section>
+      <h2>Design Route Status</h2>
+      <table>
+        <tr><td>Logical nets</td><td>3139</td></tr>
+        <tr><td>Nets not needing routing</td><td>1141</td></tr>
+        <tr><td>Internally routed nets</td><td>1141</td></tr>
+        <tr><td>Routable nets</td><td>1998</td></tr>
+        <tr><td>Fully routed nets</td><td class="good">1998</td></tr>
+        <tr><td>Nets with routing errors</td><td class="good">0</td></tr>
+        <tr><td>DRC</td><td><span class="good">0 Error</span> / <span class="warn">1 Warning</span></td></tr>
+      </table>
+    </section>
+    <section>
+      <h2>SHA-256 校验</h2>
+      <div class="artifact">
+        <div class="name">cpu7_digital_twin.bit</div>
+        <div class="meta">2,192,111 bytes · 2026-09-09 21:43:35 +08:00</div>
+        <div class="hash">32F973A43E363A9BE04BC347C3CA481DCD3A96DB4CAC5D204774EA8BDC09041E</div>
+      </div>
+      <div class="artifact">
+        <div class="name">cpu7_digital_twin_routed.dcp</div>
+        <div class="meta">1,161,912 bytes · 2026-09-09 21:43:56 +08:00</div>
+        <div class="hash">DE50C944B2AA4D919CCAB488F92DF82C66A53836AE62AFED61C0054B7BD10BAF</div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="badge">1998 / 1998 Fully Routed</div>
+    <div class="badge">0 Routing Errors</div>
+    <div class="source">reports/CPU7_route_status.rpt · ARTIFACT_CHECKSUMS.md</div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+Running: xsim.dir/post_impl_cpu7_sim/xsimk.exe -wdb post_impl_cpu7_wave_capture_v2.wdb -simmode gui -simrunnum 0 -socket 52636
+Design successfully loaded
+Design Loading Memory Usage: 57956 KB (Peak: 57956 KB)
+Design Loading CPU Usage: 124 ms
+Simulation completed
+Simulation Memory Usage: 75524 KB (Peak: 75524 KB)
+Simulation CPU Usage: 978984 ms
